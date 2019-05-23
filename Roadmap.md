@@ -1,4 +1,4 @@
-Components
+# Components
 - [x] Button
 - [x] Button group
 - [x] Button toolbar
@@ -11,7 +11,7 @@ Components
 - [ ] Card
 - [ ] Table
 
-Methods
+# Methods
 - [x] Spacing
 - [x] Style
 - [x] Sizes

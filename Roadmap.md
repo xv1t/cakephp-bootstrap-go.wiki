@@ -6,7 +6,7 @@
 - [ ] Form
 - [x] Icon Fa
 - [ ] Input
-- [ ] Row
+- [X] Row
 - [x] Navtabs
 - [ ] Card
 - [ ] Table

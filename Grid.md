@@ -25,11 +25,9 @@ col-xl-auto
 
 ```
 
-## Other
+## Breack col
 ```
 w-100
-d-none
-d-md-block
 ```
 
 ## Padding
@@ -64,4 +62,21 @@ ml-md-
 Right
 ```
 mr-lg-4
+```
+
+
+# Row alignment
+```
+justify-content-start
+justify-content-center
+justify-content-end
+justify-content-around
+justify-content-between
+```
+
+
+##  other
+```
+d-none
+d-md-block
 ```
